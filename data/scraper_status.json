@@ -1,9 +1,23 @@
 {
-  "ts": "2026-12-04T12:00:12.620554+00:00",
+  "ts": "2026-12-04T15:05:18.432099+00:00",
   "success": false,
-  "error": "Failed to fetch https://4codds.com/api/v2/board/football (Failed to perform, curl: (6) Could not resolve host: 4codds.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.) after 4 retries.",
-  "games_count": 0,
+  "error": "Missing complete DraftKings market for 13 of 13 games: LAC@TB, JAX@CHI, GB@NO, DET@ATL, WAS@TEN, SF@NYG, CIN@CLE, MIA@DEN, PHI@ARI, BUF@NE, CAR@MIN, HOU@PIT, DAL@SEA",
+  "games_count": 13,
   "valid_games_count": 0,
-  "invalid_games": [],
+  "invalid_games": [
+    "LAC@TB",
+    "JAX@CHI",
+    "GB@NO",
+    "DET@ATL",
+    "WAS@TEN",
+    "SF@NYG",
+    "CIN@CLE",
+    "MIA@DEN",
+    "PHI@ARI",
+    "BUF@NE",
+    "CAR@MIN",
+    "HOU@PIT",
+    "DAL@SEA"
+  ],
   "closed_games_count": 0
 }
