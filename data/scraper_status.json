@@ -1,8 +1,8 @@
 {
-  "ts": "2026-12-04T03:05:43.645755+00:00",
+  "ts": "2026-12-04T06:05:20.198561+00:00",
   "success": false,
-  "error": "Missing complete DraftKings market for 13 of 14 games: LAC@TB, JAX@CHI, GB@NO, DET@ATL, WAS@TEN, SF@NYG, CIN@CLE, MIA@DEN, PHI@ARI, BUF@NE, CAR@MIN, HOU@PIT, DAL@SEA",
-  "games_count": 14,
+  "error": "Missing complete DraftKings market for 13 of 13 games: LAC@TB, JAX@CHI, GB@NO, DET@ATL, WAS@TEN, SF@NYG, CIN@CLE, MIA@DEN, PHI@ARI, BUF@NE, CAR@MIN, HOU@PIT, DAL@SEA",
+  "games_count": 13,
   "valid_games_count": 0,
   "invalid_games": [
     "LAC@TB",
@@ -19,5 +19,5 @@
     "HOU@PIT",
     "DAL@SEA"
   ],
-  "closed_games_count": 1
+  "closed_games_count": 0
 }
