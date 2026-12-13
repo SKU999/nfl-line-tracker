@@ -1,15 +1,14 @@
 {
-  "ts": "2026-12-13T21:05:26.229080+00:00",
+  "ts": "2026-12-13T21:22:55.137371+00:00",
   "success": false,
-  "error": "Missing complete DraftKings market for 5 of 13 games: LAC@LVR, LAR@SF, NYG@SEA, BUF@GB, PIT@JAX",
-  "games_count": 13,
+  "error": "Missing complete DraftKings market for 4 of 7 games: NYG@SEA, LAR@SF, BUF@GB, PIT@JAX",
+  "games_count": 7,
   "valid_games_count": 0,
   "invalid_games": [
-    "LAC@LVR",
-    "LAR@SF",
     "NYG@SEA",
+    "LAR@SF",
     "BUF@GB",
     "PIT@JAX"
   ],
-  "closed_games_count": 8
+  "closed_games_count": 3
 }
