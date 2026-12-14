@@ -1,12 +1,10 @@
 {
-  "ts": "2026-12-13T21:22:55.137371+00:00",
+  "ts": "2026-12-14T00:02:05.186200+00:00",
   "success": false,
-  "error": "Missing complete DraftKings market for 4 of 7 games: NYG@SEA, LAR@SF, BUF@GB, PIT@JAX",
-  "games_count": 7,
+  "error": "Missing complete DraftKings market for 2 of 5 games: BUF@GB, PIT@JAX",
+  "games_count": 5,
   "valid_games_count": 0,
   "invalid_games": [
-    "NYG@SEA",
-    "LAR@SF",
     "BUF@GB",
     "PIT@JAX"
   ],
