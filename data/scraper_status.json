@@ -1,8 +1,8 @@
 {
-  "ts": "2026-12-21T00:07:42.313064+00:00",
+  "ts": "2026-12-21T01:16:42.234191+00:00",
   "success": false,
-  "error": "Missing complete DraftKings market for 15 of 18 games: DET@MIN, NE@KC, HOU@PHI, GB@CHI, BUF@DEN, LAR@SEA, CIN@IND, WAS@MIN, TB@ATL, CAR@PIT, ARI@NO, CLE@BAL, NE@NYJ, TEN@LVR, SF@KC",
-  "games_count": 18,
+  "error": "Missing complete DraftKings market for 16 of 16 games: DET@MIN, NE@KC, HOU@PHI, GB@CHI, BUF@DEN, LAR@SEA, CIN@IND, WAS@MIN, TB@ATL, CAR@PIT, ARI@NO, CLE@BAL, NE@NYJ, LAC@MIA, TEN@LVR, SF@KC",
+  "games_count": 16,
   "valid_games_count": 0,
   "invalid_games": [
     "DET@MIN",
@@ -18,8 +18,9 @@
     "ARI@NO",
     "CLE@BAL",
     "NE@NYJ",
+    "LAC@MIA",
     "TEN@LVR",
     "SF@KC"
   ],
-  "closed_games_count": 3
+  "closed_games_count": 0
 }
