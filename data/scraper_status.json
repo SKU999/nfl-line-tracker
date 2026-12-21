@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-21T03:06:55.090871+00:00",
+  "ts": "2026-12-21T04:07:01.504090+00:00",
   "success": false,
   "error": "Missing complete DraftKings market for 16 of 17 games: NE@KC, HOU@PHI, GB@CHI, BUF@DEN, LAR@SEA, CIN@IND, WAS@MIN, TB@ATL, CAR@PIT, ARI@NO, CLE@BAL, NE@NYJ, LAC@MIA, TEN@LVR, SF@KC, JAX@DAL",
   "games_count": 17,
