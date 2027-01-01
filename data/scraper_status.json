@@ -1,8 +1,8 @@
 {
-  "ts": "2027-01-01T03:06:34.355063+00:00",
+  "ts": "2027-01-01T06:06:09.163863+00:00",
   "success": false,
-  "error": "Missing complete DraftKings market for 15 of 16 games: WAS@JAX, KC@LAC, LAR@TB, MIN@NYJ, PIT@TEN, BUF@MIA, IND@CLE, NO@ATL, SEA@CAR, NYG@DAL, LVR@ARI, DET@CHI, PHI@SF, DEN@NE, HOU@GB",
-  "games_count": 16,
+  "error": "Missing complete DraftKings market for 15 of 15 games: WAS@JAX, KC@LAC, LAR@TB, MIN@NYJ, PIT@TEN, BUF@MIA, IND@CLE, NO@ATL, SEA@CAR, NYG@DAL, LVR@ARI, DET@CHI, PHI@SF, DEN@NE, HOU@GB",
+  "games_count": 15,
   "valid_games_count": 0,
   "invalid_games": [
     "WAS@JAX",
@@ -21,5 +21,5 @@
     "DEN@NE",
     "HOU@GB"
   ],
-  "closed_games_count": 1
+  "closed_games_count": 0
 }
